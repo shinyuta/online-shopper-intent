@@ -19,10 +19,11 @@ Scores are for the buyer class on 1,831 held-out sessions, 286 of which ended in
 | Neural network, no PageValues | 0.302 | 0.570 | 0.395 | 0.326 | 0.753 |
 | Logistic regression, no PageValues | 0.288 | 0.524 | 0.372 | 0.327 | 0.741 |
 
-- **The neural network finds more buyers:** 203 of 286, against 170 for logistic regression. It also wrongly flags more sessions, 128 against 87.
-- **Most of the signal is one feature.** `PageValues` is a Google Analytics metric based on a store's past sales. Without it, both models drop to about twice the random PR-AUC of 0.16.
-- **The lead is not one lucky run.** The network beat logistic regression with all five random seeds I tried.
-- **Accuracy is misleading here.** Always predicting "no purchase" is 84.4% accurate and finds no buyers.
+The neural network found 203 of the 286 buyers and logistic regression found 170. The network also flagged more sessions by mistake, 128 against 87. It beat logistic regression with all five random seeds I tried.
+
+Both models depend heavily on `PageValues`, a Google Analytics metric based on a store's past sales. Without it, their PR-AUC drops to about twice the 0.16 you'd get by guessing at random.
+
+I left accuracy out of the table because always predicting "no purchase" is 84.4% accurate and finds no buyers.
 
 ![F1, PR-AUC and ROC-AUC for both models, with all features and without PageValues](docs/pagevalues.svg)
 
