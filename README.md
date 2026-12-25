@@ -24,9 +24,9 @@ Scores are for the buyer class on 1,831 held-out sessions, 286 of which ended in
 - **The lead is not one lucky run.** The network beat logistic regression with all five random seeds I tried.
 - **Accuracy is misleading here.** Always predicting "no purchase" is 84.4% accurate and finds no buyers.
 
-![F1, PR-AUC and ROC-AUC for both models, with all features and without PageValues](figures/pagevalues_ablation.png)
+![F1, PR-AUC and ROC-AUC for both models, with all features and without PageValues](docs/pagevalues.svg)
 
-![Precision-recall curves for both models, with and without PageValues](figures/precision_recall.png)
+![Precision-recall curves for both models, with and without PageValues](docs/precision-recall.svg)
 
 ## How it works
 
@@ -75,7 +75,7 @@ It takes a few minutes on a laptop or desktop CPU, and rewrites `figures/` and `
 | [`data/`](data) | The dataset and its source |
 | [`figures/`](figures) | Charts made by the notebook |
 | [`results/`](results) | Test scores, tuning results and seed runs |
-| [`docs/`](docs) | Report and poster |
+| [`docs/`](docs) | Report, poster and README images |
 
 ## Limitations
 
