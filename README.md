@@ -90,7 +90,7 @@ Python, PyTorch, scikit-learn, pandas, Matplotlib and seaborn.
 
 ## Credits
 
-The [dataset](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset) is by C. O. Sakar and Y. Kastro, from the UCI Machine Learning Repository, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Course slides and notebooks from CSCI 4521 informed the methods. Full references are in the [report](docs/report.pdf).
+The [dataset](https://archive.ics.uci.edu/dataset/468/online+shoppers+purchasing+intention+dataset) is by C. O. Sakar and Y. Kastro, from the UCI Machine Learning Repository, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The methods draw on slides and notebooks from CSCI 4521. Full references are in the [report](docs/report.pdf).
 
 ## License
 
