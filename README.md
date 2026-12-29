@@ -2,6 +2,13 @@
   <img src="docs/banner.svg" alt="Online Shopper Intent" width="100%">
 </p>
 
+<p align="center">
+  <img src="docs/badge-python.svg" alt="Python 3.12 or newer" height="32">
+  <img src="docs/badge-pytorch.svg" alt="PyTorch" height="32">
+  <img src="docs/badge-scikit-learn.svg" alt="scikit-learn" height="32">
+  <a href="LICENSE"><img src="docs/badge-license.svg" alt="MIT License" height="32"></a>
+</p>
+
 A neural network and a logistic regression model that predict whether an online shopping session will end in a purchase, using 12,205 sessions from one store.
 
 It was my final project for CSCI 4521: Applied Machine Learning at the University of Minnesota, fall 2026.
